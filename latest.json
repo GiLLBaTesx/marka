@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
+  "versionCode": 1,
   "versionName": "1.0",
-  "releasedAt": "2026-11-27",
+  "releasedAt": "2026-12-01",
   "apkUrl": "https://github.com/GiLLBaTesx/marka/releases/download/v1.0/Marka.apk",
-  "sha256": "e103a80f9841547526a07ad2120e46d5511b448a5c8291fb6a7738aaa52ff282",
+  "sha256": "aa0dbaf7178658c76694d37335bc4df2af51455451e1626dea8133c545b7ccfa",
   "sizeBytes": 65517181,
   "notes": [
     "Marka is an offline written-assessment companion built for Filipino teachers",
