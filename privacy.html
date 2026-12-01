@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy – Marka</title><meta name="theme-color" content="#03045E">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#03045E;--cobalt:#0047AB;--ink:#141A32;--muted:#586180;--bg:#F4F9FF}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;color:var(--ink);background:var(--bg);margin:0;-webkit-font-smoothing:antialiased}
+.nav{background:var(--navy);color:#fff}.nav-in{max-width:880px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem}.brand img{width:34px;height:34px;border-radius:9px;background:#fff;padding:2px}
+.nav a.back{color:#dbe6ff;text-decoration:none;font-weight:600;font-size:.92rem}.nav a.back:hover{color:#fff}
+.hero{background:linear-gradient(180deg,var(--navy),#06117a);color:#fff;text-align:center;padding:34px 20px 44px}
+.hero h1{margin:0;font-size:clamp(1.7rem,5vw,2.3rem);font-weight:800;letter-spacing:-.02em}.hero p{margin:8px auto 0;max-width:36rem;color:#dbe6ff}
+.tabs{display:flex;gap:8px;justify-content:center;margin-top:18px;flex-wrap:wrap}.tabs a{color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.28)}
+.tabs a[aria-current=page]{background:#fff;color:var(--navy);border-color:#fff}
+main{max-width:760px;margin:-22px auto 0;padding:0 16px 56px}
+.sheet{background:#fff;border-radius:22px;padding:8px 24px 26px;box-shadow:0 6px 28px rgba(3,4,94,.10)}
+h2{color:var(--navy);margin:2rem 0 .4rem;font-size:1.2rem;font-weight:800}h3{color:var(--navy);margin:1.2rem 0 .2rem;font-size:1rem}
+a{color:var(--cobalt)}li{margin:.3rem 0}p{margin:.5rem 0}
+.note{background:#eef4ff;border-radius:14px;padding:12px 16px;margin:18px 0 0}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:8px 20px 36px}footer a{margin:0 8px;white-space:nowrap}
+</style></head><body>
+<div class="nav"><div class="nav-in"><a class="brand" href="https://marka-ph.pages.dev/"><img src="assets/logo.png" alt="">Marka</a><a class="back" href="https://marka-ph.pages.dev/">← Back to the Marka website</a></div></div>
+<div class="hero"><h1>Privacy Policy</h1><p>Your exam and student data stays on your device.<br>Last updated: November 28, 2026</p><nav class="tabs" aria-label="Legal"><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="delete-account.html">Delete your account</a></nav></div>
+<main><div class="sheet">
+<h2>1. Introduction</h2>
+<p>Avincus Software Development Services (&#x27;we&#x27;, &#x27;our&#x27;, or &#x27;us&#x27;) publishes the Marka mobile application (&#x27;the App&#x27;). This Privacy Policy explains what information the App handles and how it is protected.</p>
+<p>In short: Marka works offline and your exam and student data stays on your device and is not uploaded to us. The only things that go over the internet are your Google sign-in account (see section 2) and the content and update checks in section 7. None of them carries exam, student or score information.</p>
+<h2>2. Your Marka Account</h2>
+<p>Marka asks you to sign in with your Google account. We use it to recognise your account and to help protect Marka against unauthorised copies. When you sign in, Google and Firebase Authentication give us:</p>
+<ul>
+<li>Your Google account ID and email address</li>
+<li>The name and profile picture on your Google account</li>
+<li>When you signed in</li>
+</ul>
+<p>We also keep a small record for your account: the date it was created and the date you last used the App. These records contain no exam, student or score information, and are not used for advertising or shared with anyone. You can sign out or delete your account at any time in Settings. Deleting it removes your account and this record; your data on your device is not affected.</p>
+<p>To stop the free trial being repeated on the same phone, we also keep a one-way hash of your phone&#x27;s identifier (it cannot be turned back into that identifier) and the date Marka first saw the phone. It holds nothing about you.</p>
+<p>When a Free plan limit stops you (for example the 30 scans per exam), Marka adds one to an anonymous count for that limit on our server, once per limit on your copy of the App. The count carries no account, phone, exam, student or score information. We use it only to set fair limits.</p>
+<p>During the beta, the Premium button opens your email app with a message to us. Marka sends nothing itself: only what you choose to write and send from your email app reaches us, together with your email address, the way any email does. We use it to decide how Premium should work and, if you ask, to tell you when it opens.</p>
+<h2>3. Information Stored on Your Device</h2>
+<p>When you use the App, the following is created and stored only on your device:</p>
+<ul>
+<li>Subjects, exams, answer keys and MELC tags</li>
+<li>Student names and IDs that you enter or import</li>
+<li>Scanned answers, scores and analytics</li>
+<li>Scanned answer sheet images</li>
+<li>Backups you create</li>
+</ul>
+<p>We do not have access to this data.</p>
+<h2>4. How Your Data Is Protected</h2>
+<ul>
+<li>The local database is encrypted with AES-256 (SQLCipher)</li>
+<li>The encryption key is itself encrypted by a key held in the Android Keystore</li>
+<li>Backups are encrypted with a password you choose. We cannot recover a forgotten password, and we cannot open your backups</li>
+<li>Optional app lock using your fingerprint, face or device screen lock</li>
+<li>Warnings on rooted or otherwise compromised devices</li>
+</ul>
+<h2>5. Purchases and Subscriptions</h2>
+<p>Premium is paid for through PayMongo, our payment provider, on its own secure page (GCash, Maya or card). PayMongo processes your payment and tells us that it was paid, along with your Marka account ID so that we can turn Premium on, and we keep a record of each payment (the amount, the date and PayMongo&#x27;s reference) against that account. We do not receive or store your card or wallet details. PayMongo handles them under its own privacy policy.</p>
+<h2>6. Permissions</h2>
+<ul>
+<li>Camera: to scan answer sheets</li>
+<li>Internet: to sign in, to download DepEd competencies and forms, and to look for app updates. Scanning, grading and reports work without it</li>
+<li>Notifications (optional): to show reminders, status messages and a notice when a new version of Marka is ready</li>
+<li>Storage / file access: to save and share exports and backups you request</li>
+<li>Biometrics or screen lock (optional): for the app lock feature</li>
+<li>Install updates (website version only): so Marka can install its own updates after you approve them. Android also asks you to allow this once. It is not used to install anything else</li>
+</ul>
+<h2>7. Third-Party Components</h2>
+<p>Marka uses Google ML Kit for text and barcode recognition. This recognition runs on your device. Images are not sent to us.</p>
+<p>Marka uses Google Sign-In and Firebase (a Google service) to sign you in and to hold your account record. Their handling of that information is covered by Google&#x27;s privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>When your phone is online, Marka downloads a small public file of DepEd competencies, forms and news from our server. The request carries no information about you, your students or your exams, only the standard connection details any web request has. You can turn automatic updates off in Settings &gt; DepEd updates.</p>
+<p id="app-updates">App updates. If you installed Marka from the Marka website, the App looks for new versions about once a day and whenever you open it. It reads a small public file hosted on GitHub Pages and, when you update or have automatic download on Wi-Fi turned on, downloads the update from GitHub Releases. These requests carry no information about you, your students or your exams, only the standard connection details any web request has, which GitHub receives under its own privacy statement: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a>. Each download is checked against its published fingerprint and signature before it is installed, and is kept in the App&#x27;s private storage only until it is installed. You can turn off automatic download and update notifications in Settings &gt; App updates.</p>
+<p>The App does not contain advertising and does not sell or share your data for marketing.</p>
+<h2>8. Sharing and Disclosure</h2>
+<p>We do not sell, rent or share your student data. Files you export (CSV, PDF, backups) go only where you choose to send them.</p>
+<p>We may disclose information only if required by law.</p>
+<h2>9. Data Retention and Deletion</h2>
+<ul>
+<li>Your data stays on your device until you delete it</li>
+<li>Deleted items remain in the in-app Recycle Bin for 30 days, then are removed</li>
+<li>Uninstalling the App removes its local data from your device</li>
+<li>Backups you export are copies you control; delete them yourself when no longer needed</li>
+</ul>
+<p>Because we hold no copy of your exam data, you are in control of its deletion. We cannot recover data that you delete or lose, so please keep your own backups.</p>
+<h2>10. Children&#x27;s Privacy</h2>
+<p>Marka is designed for educators (adults 18+). It stores information about students, who may be minors, that you enter. We do not knowingly collect personal information from children.</p>
+<p>If you use Marka with students&#x27; information, you are responsible for:</p>
+<ul>
+<li>Having the authority and any required consent from your school or guardians</li>
+<li>Complying with applicable data protection laws, including the Philippine Data Privacy Act of 2012</li>
+<li>Keeping your device secure</li>
+</ul>
+<h2>11. Your Rights</h2>
+<p>Because your data is stored on your device, you can view, correct, export and delete it directly in the App, and you can delete your account in Settings. For any other privacy request, contact us using the details below.</p>
+<h2>12. Changes to This Policy</h2>
+<p>We may update this policy. We will change the &#x27;Last Updated&#x27; date and, for significant changes, notify you in the App. Continued use after changes means you accept the updated policy.</p>
+<h2>13. Contact Us</h2>
+<p>If you have questions about this Privacy Policy, please contact us:</p>
+<p><strong>Email and support</strong><br><a href="mailto:avincus.softwaredevelopment@gmail.com">avincus.softwaredevelopment@gmail.com</a></p>
+<p><strong>Address</strong><br>Avincus Software Development Services, Philippines</p>
+<p><strong>Response Time</strong><br>Within 48 hours</p>
+</div></main>
+<footer><a href="https://marka-ph.pages.dev/">Marka website</a><a href="https://marka-ph.pages.dev/tutorials.html">Video tutorials</a><a href="mailto:avincus.softwaredevelopment@gmail.com">Email support</a><br>Marka · Avincus Software Development Services, Philippines</footer>
+</body></html>
