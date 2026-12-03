@@ -93,27 +93,26 @@
   show(0, false);
 })();
 
-/* Hero: a sheet that grades itself. The scan line sweeps down, the red pen marks each answer, then the score is circled.
-   Without script, or with reduced motion, the finished sheet simply stays on screen. */
+/* Hero: what comes after the scan. MELC mastery fills in row by row, the weak one is circled, then the DepEd form fills in.
+   Without script, or with reduced motion, the finished picture simply stays on screen. */
 (function () {
   var d = document.querySelector(".sd");
   if (!d) return;
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var rows = Array.prototype.slice.call(d.querySelectorAll(".sd-row"));
+  var mr = Array.prototype.slice.call(d.querySelectorAll(".mr"));
+  var fr = Array.prototype.slice.call(d.querySelectorAll(".fr"));
   var timers = [], visible = true;
   function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
   function play() {
     timers.forEach(clearTimeout); timers = [];
-    d.classList.remove("scanning", "done"); d.classList.add("run");
-    rows.forEach(function (r) { r.classList.remove("on"); });
-    later(function () { d.classList.add("scanning"); }, 500);
-    var SWEEP = 1500;
-    rows.forEach(function (r, i) {
-      var k = i % 2 === 0 ? i / 2 : (i - 1) / 2; // left column rows 0..4, right column the same heights
-      later(function () { r.classList.add("on"); }, 500 + SWEEP * ((k + 0.5) / 5));
-    });
-    later(function () { d.classList.remove("scanning"); d.classList.add("done"); }, 500 + SWEEP + 250);
-    later(function () { if (visible && !document.hidden) play(); else later(play, 2000); }, 500 + SWEEP + 6500);
+    d.classList.remove("done"); d.classList.add("run");
+    mr.concat(fr).forEach(function (r) { r.classList.remove("on"); });
+    mr.forEach(function (r, i) { later(function () { r.classList.add("on"); }, 500 + i * 650); });
+    var t = 500 + mr.length * 650 + 300;
+    later(function () { d.classList.add("done"); }, t);
+    fr.forEach(function (r, i) { later(function () { r.classList.add("on"); }, t + 900 + i * 450); });
+    var end = t + 900 + fr.length * 450 + 5000;
+    later(function () { if (visible && !document.hidden) play(); else later(play, 2000); }, end);
   }
   if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: 0.2 }).observe(d);
   later(play, 900);
