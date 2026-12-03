@@ -376,3 +376,5 @@ i.hi, i.ok { background: #3A9468; } i.near { background: #D9A21B; } i.no { backg
 .own-list li > span:last-child { color: var(--on-navy-2); font-size: .96rem; }
 .own-list a { color: var(--hi); }
 @media (max-width: 860px) { .own-in { grid-template-columns: 1fr; gap: 36px; } .own-ico { width: 80px; height: 80px; } }
+
+.steps-note { margin: 36px 0 0; text-align: center; font-family: var(--hand); font-size: 1.9rem; font-weight: 700; color: var(--red); transform: rotate(-1deg); }
